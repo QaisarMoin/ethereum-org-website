@@ -26,7 +26,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -51,7 +50,6 @@ robots.txt
 .crowdin
 
 # workplace configuration
-.vscode
 .idea
 
 # Crowdin report output
@@ -60,3 +58,4 @@ src/data/crowdin/bucketsAwaitingReviewReport.csv
 # Storybook
 build-storybook.log
 storybook-static
+config.bat
